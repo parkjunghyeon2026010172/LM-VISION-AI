@@ -120,6 +120,6 @@ python -m unittest discover -s tests -v
 - [NumPy FFT](https://numpy.org/doc/stable/reference/routines.fft.html)
 
 ---
-작성자: **[학번 및 이름을 입력하세요]**
+작성자: 박중현 / 2026010172
 
 과목: 초연결디지털시대 화학공학기술 (Hyper 2026)
